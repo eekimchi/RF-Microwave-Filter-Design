@@ -1,0 +1,15 @@
+G04 ========================BEGIN FILE IDENTIFICATION RECORD===============*
+G04 File Format : GERBER RS274X*
+G04 File Origin : Ansoft Designer*
+G04 =====THIS FILE CONTAINS GERBER DATA FOR LAYERS  fiducials*
+G04 Design Name C:/Users/kim0145/Documents/Ansoft/RF Filters Final Project Files/1 GHz Miniaturized Outline*
+%FSLAX55Y55*MOMM*%
+%ADD10C, 1.500000*%
+G75*
+%LPD*%G54D10*
+X-200000Y2000000D03*
+G54D10*
+X3400000Y400000D03*
+G54D10*
+X2500000Y4000000D03*
+M02*
